@@ -1,0 +1,154 @@
+package com.google.crypto.tink.aead;
+
+import defpackage.sc0;
+import java.security.GeneralSecurityException;
+import java.security.InvalidAlgorithmParameterException;
+import java.util.Objects;
+import javax.annotation.Nullable;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes.dex */
+public final class AesEaxParameters extends AeadParameters {
+    private final int ivSizeBytes;
+    private final int keySizeBytes;
+    private final int tagSizeBytes;
+    private final Variant variant;
+
+    /* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+    public static final class Builder {
+
+        @Nullable
+        private Integer ivSizeBytes;
+
+        @Nullable
+        private Integer keySizeBytes;
+
+        @Nullable
+        private Integer tagSizeBytes;
+        private Variant variant;
+
+        public AesEaxParameters build() throws GeneralSecurityException {
+            Integer num = this.keySizeBytes;
+            if (num == null) {
+                throw new GeneralSecurityException("Key size is not set");
+            }
+            if (this.ivSizeBytes == null) {
+                throw new GeneralSecurityException("IV size is not set");
+            }
+            if (this.variant == null) {
+                throw new GeneralSecurityException("Variant is not set");
+            }
+            if (this.tagSizeBytes != null) {
+                return new AesEaxParameters(num.intValue(), this.ivSizeBytes.intValue(), this.tagSizeBytes.intValue(), this.variant);
+            }
+            throw new GeneralSecurityException("Tag size is not set");
+        }
+
+        public Builder setIvSizeBytes(int i) throws GeneralSecurityException {
+            if (i != 12 && i != 16) {
+                throw new GeneralSecurityException(String.format("Invalid IV size in bytes %d; acceptable values have 12 or 16 bytes", Integer.valueOf(i)));
+            }
+            this.ivSizeBytes = Integer.valueOf(i);
+            return this;
+        }
+
+        public Builder setKeySizeBytes(int i) throws GeneralSecurityException {
+            if (i != 16 && i != 24 && i != 32) {
+                throw new InvalidAlgorithmParameterException(String.format("Invalid key size %d; only 16-byte, 24-byte and 32-byte AES keys are supported", Integer.valueOf(i)));
+            }
+            this.keySizeBytes = Integer.valueOf(i);
+            return this;
+        }
+
+        public Builder setTagSizeBytes(int i) throws GeneralSecurityException {
+            if (i < 0 || i > 16) {
+                throw new GeneralSecurityException(String.format("Invalid tag size in bytes %d; value must be at most 16 bytes", Integer.valueOf(i)));
+            }
+            this.tagSizeBytes = Integer.valueOf(i);
+            return this;
+        }
+
+        public Builder setVariant(Variant variant) {
+            this.variant = variant;
+            return this;
+        }
+
+        private Builder() {
+            this.keySizeBytes = null;
+            this.ivSizeBytes = null;
+            this.tagSizeBytes = null;
+            this.variant = Variant.NO_PREFIX;
+        }
+    }
+
+    /* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+    public static final class Variant {
+        private final String name;
+        public static final Variant TINK = new Variant("TINK");
+        public static final Variant CRUNCHY = new Variant("CRUNCHY");
+        public static final Variant NO_PREFIX = new Variant("NO_PREFIX");
+
+        private Variant(String str) {
+            this.name = str;
+        }
+
+        public String toString() {
+            return this.name;
+        }
+    }
+
+    public static Builder builder() {
+        return new Builder();
+    }
+
+    public boolean equals(Object obj) {
+        if (!(obj instanceof AesEaxParameters)) {
+            return false;
+        }
+        AesEaxParameters aesEaxParameters = (AesEaxParameters) obj;
+        return aesEaxParameters.getKeySizeBytes() == getKeySizeBytes() && aesEaxParameters.getIvSizeBytes() == getIvSizeBytes() && aesEaxParameters.getTagSizeBytes() == getTagSizeBytes() && aesEaxParameters.getVariant() == getVariant();
+    }
+
+    public int getIvSizeBytes() {
+        return this.ivSizeBytes;
+    }
+
+    public int getKeySizeBytes() {
+        return this.keySizeBytes;
+    }
+
+    public int getTagSizeBytes() {
+        return this.tagSizeBytes;
+    }
+
+    public Variant getVariant() {
+        return this.variant;
+    }
+
+    @Override // com.google.crypto.tink.Parameters
+    public boolean hasIdRequirement() {
+        return this.variant != Variant.NO_PREFIX;
+    }
+
+    public int hashCode() {
+        return Objects.hash(Integer.valueOf(this.keySizeBytes), Integer.valueOf(this.ivSizeBytes), Integer.valueOf(this.tagSizeBytes), this.variant);
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder("AesEax Parameters (variant: ");
+        sb.append(this.variant);
+        sb.append(", ");
+        sb.append(this.ivSizeBytes);
+        sb.append("-byte IV, ");
+        sb.append(this.tagSizeBytes);
+        sb.append("-byte tag, and ");
+        return sc0.h(sb, this.keySizeBytes, "-byte key)");
+    }
+
+    private AesEaxParameters(int i, int i2, int i3, Variant variant) {
+        this.keySizeBytes = i;
+        this.ivSizeBytes = i2;
+        this.tagSizeBytes = i3;
+        this.variant = variant;
+    }
+}

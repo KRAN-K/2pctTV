@@ -1,0 +1,13 @@
+package androidx.camera.camera2.internal.compat.quirk;
+
+import defpackage.qe3;
+import java.util.Arrays;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes.dex */
+public class InvalidVideoProfilesQuirk implements qe3 {
+    public static final List a = Arrays.asList("pixel 4", "pixel 4a", "pixel 4a (5g)", "pixel 4 xl", "pixel 5", "pixel 5a", "pixel 6", "pixel 6a", "pixel 6 pro", "pixel 7", "pixel 7 pro");
+    public static final List b = Arrays.asList("cph2417", "cph2451");
+    public static final List c = Arrays.asList("cph2437", "cph2525", "pht110");
+}

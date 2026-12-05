@@ -1,0 +1,11 @@
+package defpackage;
+
+import java.io.File;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes.dex */
+public interface tv0 {
+    File i(h02 h02Var);
+
+    void l(h02 h02Var, l65 l65Var);
+}

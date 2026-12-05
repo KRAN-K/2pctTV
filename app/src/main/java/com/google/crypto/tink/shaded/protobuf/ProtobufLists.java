@@ -1,0 +1,58 @@
+package com.google.crypto.tink.shaded.protobuf;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes.dex */
+@CheckReturnValue
+final class ProtobufLists {
+    private ProtobufLists() {
+    }
+
+    public static Internal.BooleanList emptyBooleanList() {
+        return BooleanArrayList.emptyList();
+    }
+
+    public static Internal.DoubleList emptyDoubleList() {
+        return DoubleArrayList.emptyList();
+    }
+
+    public static Internal.FloatList emptyFloatList() {
+        return FloatArrayList.emptyList();
+    }
+
+    public static Internal.IntList emptyIntList() {
+        return IntArrayList.emptyList();
+    }
+
+    public static Internal.LongList emptyLongList() {
+        return LongArrayList.emptyList();
+    }
+
+    public static <E> Internal.ProtobufList<E> emptyProtobufList() {
+        return ProtobufArrayList.emptyList();
+    }
+
+    public static <E> Internal.ProtobufList<E> mutableCopy(Internal.ProtobufList<E> protobufList) {
+        int size = protobufList.size();
+        return protobufList.mutableCopyWithCapacity2(size == 0 ? 10 : size * 2);
+    }
+
+    public static Internal.BooleanList newBooleanList() {
+        return new BooleanArrayList();
+    }
+
+    public static Internal.DoubleList newDoubleList() {
+        return new DoubleArrayList();
+    }
+
+    public static Internal.FloatList newFloatList() {
+        return new FloatArrayList();
+    }
+
+    public static Internal.IntList newIntList() {
+        return new IntArrayList();
+    }
+
+    public static Internal.LongList newLongList() {
+        return new LongArrayList();
+    }
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pluginRow"
+    style="@style/SettingsRowClickable">
+    <ImageView
+        android:id="@+id/pluginIcon"
+        android:src="@drawable/ic_extension"
+        style="@style/SettingsRowIcon"/>
+    <LinearLayout style="@style/SettingsRowText">
+        <TextView
+            android:id="@+id/pluginTitle"
+            style="@style/SettingsRowTitle"/>
+        <TextView
+            android:id="@+id/pluginSummary"
+            style="@style/SettingsRowSummary"/>
+    </LinearLayout>
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/pluginSwitch"
+        style="@style/SettingsSwitch"/>
+</LinearLayout>

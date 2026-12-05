@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="loading_server_phrases">
+        <item>Tuzuukusa %1$s…</item>
+        <item>Tuyunga ku %1$s…</item>
+        <item>Tutandika %1$s…</item>
+        <item>Tukuba ku %1$s…</item>
+        <item>Tuyimusa %1$s…</item>
+        <item>Tusiikuula %1$s…</item>
+        <item>Tugezaako %1$s…</item>
+    </array>
+</resources>

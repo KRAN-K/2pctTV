@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>സാധാരണ വേഗത്തിൽ</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>%1$s-നെ ഉണർത്തുന്നു…</item>
+        <item>%1$s-ലേക്ക് കണക്റ്റ് ചെയ്യുന്നു…</item>
+        <item>%1$s തയ്യാറാക്കുന്നു…</item>
+        <item>%1$s ഡയൽ ചെയ്യുന്നു…</item>
+        <item>%1$s ബൂട്ട് ചെയ്യുന്നു…</item>
+        <item>%1$s-നെ വിളിച്ചുണർത്തുന്നു…</item>
+        <item>%1$s ഒന്ന് ശ്രമിച്ചുനോക്കുന്നു…</item>
+    </array>
+</resources>

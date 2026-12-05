@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Bình thường</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Đang đánh thức %1$s…</item>
+        <item>Đang kết nối với %1$s…</item>
+        <item>Đang khởi chạy %1$s…</item>
+        <item>Đang gọi %1$s…</item>
+        <item>Đang khởi động %1$s…</item>
+        <item>Đang lay dậy %1$s…</item>
+        <item>Thử %1$s xem sao…</item>
+    </array>
+</resources>

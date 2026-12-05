@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_trash"
+        android:id="@+id/action_select"
+        android:title="@string/select"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:icon="@drawable/ic_deselect_all"
+        android:id="@+id/action_select_all"
+        android:visible="false"
+        android:title="@string/select_all"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:icon="@drawable/ic_trash"
+        android:id="@+id/action_delete"
+        android:visible="false"
+        android:title="@string/delete"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:icon="@drawable/ic_sort"
+        android:id="@+id/action_filter"
+        android:title="@string/filter_title"
+        app:showAsAction="always"/>
+    <item
+        android:id="@+id/action_new_list"
+        android:title="@string/lists_new"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/action_list_settings"
+        android:visible="false"
+        android:title="@string/lists_rename"
+        app:showAsAction="never"/>
+</menu>

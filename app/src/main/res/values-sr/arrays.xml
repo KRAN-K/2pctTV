@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Нормално</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Будимо %1$s…</item>
+        <item>Повезујемо се на %1$s…</item>
+        <item>Покрећемо %1$s…</item>
+        <item>Позивамо %1$s…</item>
+        <item>Подижемо %1$s…</item>
+        <item>Дрмусамо %1$s…</item>
+        <item>Пробамо %1$s…</item>
+    </array>
+</resources>

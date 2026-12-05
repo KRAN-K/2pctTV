@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25 k.</item>
+        <item>0,5 k.</item>
+        <item>0,75 k.</item>
+        <item>Įprasta</item>
+        <item>1,25 k.</item>
+        <item>1,5 k.</item>
+        <item>2 k.</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Žadinamas %1$s…</item>
+        <item>Jungiamasi: %1$s…</item>
+        <item>Įsukamas %1$s…</item>
+        <item>Kviečiamas %1$s…</item>
+        <item>Paleidžiamas %1$s…</item>
+        <item>Keliamas %1$s…</item>
+        <item>Bandomas %1$s…</item>
+    </array>
+</resources>

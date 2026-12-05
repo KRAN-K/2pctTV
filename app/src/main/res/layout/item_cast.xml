@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp">
+    <androidx.cardview.widget.CardView
+        android:id="@+id/castPhotoBox"
+        android:layout_width="84dp"
+        android:layout_height="84dp"
+        android:foreground="@drawable/ripple_circle"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="42dp"
+        app:cardElevation="0dp">
+        <ImageView
+            android:id="@+id/castPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:contentDescription="Cast"/>
+    </androidx.cardview.widget.CardView>
+    <TextView
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/castName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:maxLines="2"/>
+    <TextView
+        android:textSize="10sp"
+        android:textColor="@color/text_secondary"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/castCharacter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="1"/>
+</LinearLayout>

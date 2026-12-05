@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25 倍</item>
+        <item>0.5 倍</item>
+        <item>0.75 倍</item>
+        <item>正常</item>
+        <item>1.25 倍</item>
+        <item>1.5 倍</item>
+        <item>2 倍</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>正在唤醒 %1$s…</item>
+        <item>正在连接 %1$s…</item>
+        <item>正在启动 %1$s…</item>
+        <item>正在呼叫 %1$s…</item>
+        <item>正在开启 %1$s…</item>
+        <item>正在叫醒 %1$s…</item>
+        <item>试试 %1$s…</item>
+    </array>
+</resources>

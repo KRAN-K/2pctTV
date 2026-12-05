@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Ginigising ang %1$s…</item>
+        <item>Kumokonekta sa %1$s…</item>
+        <item>Inihahanda ang %1$s…</item>
+        <item>Tinatawagan ang %1$s…</item>
+        <item>Binubuksan ang %1$s…</item>
+        <item>Pinapagising ang %1$s…</item>
+        <item>Sinusubukan ang %1$s…</item>
+    </array>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>ปกติ</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>กำลังปลุก %1$s…</item>
+        <item>กำลังเชื่อมต่อกับ %1$s…</item>
+        <item>กำลังเตรียม %1$s…</item>
+        <item>กำลังเรียก %1$s…</item>
+        <item>กำลังบูต %1$s…</item>
+        <item>กำลังปลุก %1$s ให้ตื่น…</item>
+        <item>กำลังลอง %1$s…</item>
+    </array>
+</resources>

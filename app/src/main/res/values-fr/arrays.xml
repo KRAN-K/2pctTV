@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>x 0,25</item>
+        <item>x 0,5</item>
+        <item>x 0,75</item>
+        <item>Normal</item>
+        <item>x 1,25</item>
+        <item>x 1,5</item>
+        <item>x 2</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Réveil de %1$s…</item>
+        <item>Connexion à %1$s…</item>
+        <item>Lancement de %1$s…</item>
+        <item>Appel de %1$s…</item>
+        <item>Démarrage de %1$s…</item>
+        <item>On secoue %1$s…</item>
+        <item>On tente %1$s…</item>
+    </array>
+</resources>

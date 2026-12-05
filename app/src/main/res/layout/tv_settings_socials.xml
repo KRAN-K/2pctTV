@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="5dp"
+    android:paddingBottom="5dp"
+    android:focusable="false"
+    android:descendantFocusability="afterDescendants"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/tv_safe_horizontal"
+    android:paddingEnd="@dimen/tv_safe_horizontal">
+    <org.clipbox.player.tv.widget.TvPanel
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:tvPanelCornerRadius="@dimen/tv_card_radius"
+        app:tvPanelTint="@color/tv_panel_tint">
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="76dp"
+            android:paddingStart="26dp"
+            android:paddingEnd="26dp">
+            <org.clipbox.player.tv.widget.TvEntryRow
+                android:orientation="horizontal"
+                android:id="@+id/tvAboutSocials"
+                android:focusable="false"
+                android:descendantFocusability="afterDescendants"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </org.clipbox.player.tv.widget.TvPanel>
+</FrameLayout>

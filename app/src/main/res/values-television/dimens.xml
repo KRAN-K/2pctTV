@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="detail_hero_height">380dp</dimen>
+    <dimen name="hero_fade_height">96dp</dimen>
+    <dimen name="poster_card_height">144dp</dimen>
+    <dimen name="poster_card_width">96dp</dimen>
+</resources>

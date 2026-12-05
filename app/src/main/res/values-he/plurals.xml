@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="remove_items_fmt">
+        <item quantity="one">בטוחים? (%1$d פריט)</item>
+        <item quantity="two">בטוחים? (%1$d פריטים)</item>
+        <item quantity="other">בטוחים? (%1$d פריטים)</item>
+    </plurals>
+</resources>

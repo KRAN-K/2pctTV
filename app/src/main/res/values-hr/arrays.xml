@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25 x</item>
+        <item>0,5 x</item>
+        <item>0,75 x</item>
+        <item>Uobičajeno</item>
+        <item>1,25 x</item>
+        <item>1,5 x</item>
+        <item>2 x</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Budim %1$s…</item>
+        <item>Spajam %1$s…</item>
+        <item>Pokrećem %1$s…</item>
+        <item>Zovem %1$s…</item>
+        <item>Podižem %1$s…</item>
+        <item>Prodrmavam %1$s…</item>
+        <item>Isprobavam %1$s…</item>
+    </array>
+</resources>

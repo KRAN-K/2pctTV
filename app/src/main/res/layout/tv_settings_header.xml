@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="17sp"
+    android:textStyle="bold"
+    android:textColor="@color/tv_text_secondary"
+    android:id="@+id/tvSettingHeader"
+    android:paddingTop="26dp"
+    android:paddingBottom="10dp"
+    android:focusable="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/tv_safe_horizontal"
+    android:paddingEnd="@dimen/tv_safe_horizontal"/>

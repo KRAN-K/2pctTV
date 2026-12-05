@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:paddingEnd="8dp">
+    <org.clipbox.player.ui.ShadowIconView
+        android:id="@+id/actionShare"
+        android:background="?android:attr/actionBarItemBackground"
+        android:padding="8dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_share"
+        android:contentDescription="@string/share_via"/>
+    <org.clipbox.player.ui.ShadowIconView
+        android:id="@+id/actionFavourite"
+        android:background="?android:attr/actionBarItemBackground"
+        android:padding="8dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_star"
+        android:contentDescription="@string/add_to_favourites"/>
+</LinearLayout>

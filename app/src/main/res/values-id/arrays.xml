@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="loading_server_phrases">
+        <item>Membangunkan %1$s…</item>
+        <item>Menghubungkan ke %1$s…</item>
+        <item>Menyiapkan %1$s…</item>
+        <item>Memanggil %1$s…</item>
+        <item>Menyalakan %1$s…</item>
+        <item>Membangkitkan %1$s…</item>
+        <item>Mencoba %1$s…</item>
+    </array>
+</resources>

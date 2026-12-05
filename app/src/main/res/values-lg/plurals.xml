@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="remove_items_fmt">
+        <item quantity="one">Okakasa? (ekintu %1$d)</item>
+        <item quantity="other">Okakasa? (ebintu %1$d)</item>
+    </plurals>
+</resources>

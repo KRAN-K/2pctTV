@@ -1,0 +1,19 @@
+package com.google.ads.interactivemedia.v3.impl.data;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes.dex */
+public enum zzbz {
+    CREATE_SDK_OWNED_PLAYER,
+    REQUEST_ADS,
+    REQUEST_STREAM,
+    PLATFORM_COLLECT_SIGNALS,
+    COLLECT_SIGNALS,
+    INIT,
+    LOAD_ADAPTER,
+    GET_ADSIDENTITY_TOKEN,
+    GET_CONSENT_SETTINGS,
+    SETUP_AD_SHIELD,
+    GET_SPAM_MS_PARAMETER,
+    GET_SPAM_MS_PARAMETER_FROM_ADSHIELD,
+    FLUSH_EVENT_TIMESTAMPS_INFO
+}

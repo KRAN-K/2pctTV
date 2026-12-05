@@ -1,0 +1,36 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes.dex */
+public final class jp5 {
+    public final fj5 a;
+    public final String b;
+    public final Object[] c;
+    public final int d;
+
+    public jp5(rl5 rl5Var, String str, Object[] objArr) {
+        this.a = rl5Var;
+        this.b = str;
+        this.c = objArr;
+        char cCharAt = str.charAt(0);
+        if (cCharAt < 55296) {
+            this.d = cCharAt;
+            return;
+        }
+        int i = cCharAt & 8191;
+        int i2 = 1;
+        int i3 = 13;
+        while (true) {
+            int i4 = i2 + 1;
+            char cCharAt2 = str.charAt(i2);
+            if (cCharAt2 < 55296) {
+                this.d = i | (cCharAt2 << i3);
+                return;
+            } else {
+                i |= (cCharAt2 & 8191) << i3;
+                i3 += 13;
+                i2 = i4;
+            }
+        }
+    }
+}

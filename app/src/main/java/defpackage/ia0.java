@@ -1,0 +1,162 @@
+package defpackage;
+
+import java.util.LinkedHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes2.dex */
+public final class ia0 {
+    public static final rv5 b;
+    public static final be2 c;
+    public static final LinkedHashMap d;
+    public static final ia0 e;
+    public static final ia0 f;
+    public static final ia0 g;
+    public static final ia0 h;
+    public static final ia0 i;
+    public static final ia0 j;
+    public static final ia0 k;
+    public static final ia0 l;
+    public static final ia0 m;
+    public static final ia0 n;
+    public static final ia0 o;
+    public static final ia0 p;
+    public static final ia0 q;
+    public static final ia0 r;
+    public static final ia0 s;
+    public static final ia0 t;
+    public final String a;
+
+    static {
+        rv5 rv5Var = new rv5(25);
+        b = rv5Var;
+        c = new be2(11);
+        d = new LinkedHashMap();
+        rv5.k(rv5Var, "SSL_RSA_WITH_NULL_MD5");
+        rv5.k(rv5Var, "SSL_RSA_WITH_NULL_SHA");
+        rv5.k(rv5Var, "SSL_RSA_EXPORT_WITH_RC4_40_MD5");
+        rv5.k(rv5Var, "SSL_RSA_WITH_RC4_128_MD5");
+        rv5.k(rv5Var, "SSL_RSA_WITH_RC4_128_SHA");
+        rv5.k(rv5Var, "SSL_RSA_EXPORT_WITH_DES40_CBC_SHA");
+        rv5.k(rv5Var, "SSL_RSA_WITH_DES_CBC_SHA");
+        e = rv5.k(rv5Var, "SSL_RSA_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DHE_DSS_WITH_DES_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DHE_RSA_WITH_DES_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DH_anon_EXPORT_WITH_RC4_40_MD5");
+        rv5.k(rv5Var, "SSL_DH_anon_WITH_RC4_128_MD5");
+        rv5.k(rv5Var, "SSL_DH_anon_EXPORT_WITH_DES40_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DH_anon_WITH_DES_CBC_SHA");
+        rv5.k(rv5Var, "SSL_DH_anon_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "TLS_KRB5_WITH_DES_CBC_SHA");
+        rv5.k(rv5Var, "TLS_KRB5_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "TLS_KRB5_WITH_RC4_128_SHA");
+        rv5.k(rv5Var, "TLS_KRB5_WITH_DES_CBC_MD5");
+        rv5.k(rv5Var, "TLS_KRB5_WITH_3DES_EDE_CBC_MD5");
+        rv5.k(rv5Var, "TLS_KRB5_WITH_RC4_128_MD5");
+        rv5.k(rv5Var, "TLS_KRB5_EXPORT_WITH_DES_CBC_40_SHA");
+        rv5.k(rv5Var, "TLS_KRB5_EXPORT_WITH_RC4_40_SHA");
+        rv5.k(rv5Var, "TLS_KRB5_EXPORT_WITH_DES_CBC_40_MD5");
+        rv5.k(rv5Var, "TLS_KRB5_EXPORT_WITH_RC4_40_MD5");
+        f = rv5.k(rv5Var, "TLS_RSA_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_DSS_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DH_anon_WITH_AES_128_CBC_SHA");
+        g = rv5.k(rv5Var, "TLS_RSA_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_DSS_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DH_anon_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_RSA_WITH_NULL_SHA256");
+        rv5.k(rv5Var, "TLS_RSA_WITH_AES_128_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_RSA_WITH_AES_256_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_DHE_DSS_WITH_AES_128_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_RSA_WITH_CAMELLIA_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_AES_128_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_DHE_DSS_WITH_AES_256_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_AES_256_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_DH_anon_WITH_AES_128_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_DH_anon_WITH_AES_256_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_RSA_WITH_CAMELLIA_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_PSK_WITH_RC4_128_SHA");
+        rv5.k(rv5Var, "TLS_PSK_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "TLS_PSK_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_PSK_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_RSA_WITH_SEED_CBC_SHA");
+        h = rv5.k(rv5Var, "TLS_RSA_WITH_AES_128_GCM_SHA256");
+        i = rv5.k(rv5Var, "TLS_RSA_WITH_AES_256_GCM_SHA384");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_AES_128_GCM_SHA256");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_AES_256_GCM_SHA384");
+        rv5.k(rv5Var, "TLS_DHE_DSS_WITH_AES_128_GCM_SHA256");
+        rv5.k(rv5Var, "TLS_DHE_DSS_WITH_AES_256_GCM_SHA384");
+        rv5.k(rv5Var, "TLS_DH_anon_WITH_AES_128_GCM_SHA256");
+        rv5.k(rv5Var, "TLS_DH_anon_WITH_AES_256_GCM_SHA384");
+        rv5.k(rv5Var, "TLS_EMPTY_RENEGOTIATION_INFO_SCSV");
+        rv5.k(rv5Var, "TLS_FALLBACK_SCSV");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_NULL_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_RC4_128_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_NULL_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_RC4_128_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_NULL_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_RC4_128_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_NULL_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_RC4_128_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA");
+        j = rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA");
+        k = rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_anon_WITH_NULL_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_anon_WITH_RC4_128_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_anon_WITH_3DES_EDE_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_anon_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDH_anon_WITH_AES_256_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA384");
+        rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_AES_128_CBC_SHA256");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_AES_256_CBC_SHA384");
+        l = rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256");
+        m = rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_AES_128_GCM_SHA256");
+        rv5.k(rv5Var, "TLS_ECDH_ECDSA_WITH_AES_256_GCM_SHA384");
+        n = rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256");
+        o = rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_AES_128_GCM_SHA256");
+        rv5.k(rv5Var, "TLS_ECDH_RSA_WITH_AES_256_GCM_SHA384");
+        rv5.k(rv5Var, "TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA");
+        rv5.k(rv5Var, "TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA");
+        p = rv5.k(rv5Var, "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256");
+        q = rv5.k(rv5Var, "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256");
+        rv5.k(rv5Var, "TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256");
+        rv5.k(rv5Var, "TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256");
+        r = rv5.k(rv5Var, "TLS_AES_128_GCM_SHA256");
+        s = rv5.k(rv5Var, "TLS_AES_256_GCM_SHA384");
+        t = rv5.k(rv5Var, "TLS_CHACHA20_POLY1305_SHA256");
+        rv5.k(rv5Var, "TLS_AES_128_CCM_SHA256");
+        rv5.k(rv5Var, "TLS_AES_128_CCM_8_SHA256");
+    }
+
+    public ia0(String str) {
+        this.a = str;
+    }
+
+    public final String toString() {
+        return this.a;
+    }
+}

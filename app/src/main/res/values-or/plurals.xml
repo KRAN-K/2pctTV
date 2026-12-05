@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="remove_items_fmt">
+        <item quantity="one">ଆପଣ ନିଶ୍ଚିତ କି? (%1$dଟି ଆଇଟମ୍)</item>
+        <item quantity="other">ଆପଣ ନିଶ୍ଚିତ କି? (%1$dଟି ଆଇଟମ୍)</item>
+    </plurals>
+</resources>

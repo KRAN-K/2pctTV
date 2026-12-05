@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="96dp"
+    android:width="96dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <group>
+        <clip-path android:pathData="M18.00,0.00H82.00A18.00,18.00 0 0,1 100.00,18.00V82.00A18.00,18.00 0 0,1 82.00,100.00H18.00A18.00,18.00 0 0,1 0.00,82.00V18.00A18.00,18.00 0 0,1 18.00,0.00Z"/>
+        <path
+            android:fillColor="@drawable/_avatar_a04__0_res_0x7f080003"
+            android:pathData="M18.00,0.00H82.00A18.00,18.00 0 0,1 100.00,18.00V82.00A18.00,18.00 0 0,1 82.00,100.00H18.00A18.00,18.00 0 0,1 0.00,82.00V18.00A18.00,18.00 0 0,1 18.00,0.00Z"/>
+        <path
+            android:fillColor="#ffffff"
+            android:pathData="M-16.00,18.00a46.00,30.00 0 1,0 92.00,0a46.00,30.00 0 1,0 -92.00,0Z"
+            android:fillAlpha="0.1"/>
+        <path
+            android:fillColor="#3b3b47"
+            android:pathData="M22.00,44.00L26.00,14.00L46.00,32.00Z"/>
+        <path
+            android:fillColor="#3b3b47"
+            android:pathData="M78.00,44.00L74.00,14.00L54.00,32.00Z"/>
+        <path
+            android:fillColor="#ff9fb3"
+            android:pathData="M26.00,38.00L28.00,21.00L40.00,32.00Z"/>
+        <path
+            android:fillColor="#ff9fb3"
+            android:pathData="M74.00,38.00L72.00,21.00L60.00,32.00Z"/>
+        <path
+            android:fillColor="#3b3b47"
+            android:pathData="M18.00,56.00a32.00,28.00 0 1,0 64.00,0a32.00,28.00 0 1,0 -64.00,0Z"/>
+        <path
+            android:fillColor="#ffe066"
+            android:pathData="M34.80,54.00a4.20,5.00 0 1,0 8.40,0a4.20,5.00 0 1,0 -8.40,0Z"/>
+        <path
+            android:fillColor="#ffffff"
+            android:pathData="M38.90,52.20a1.50,1.50 0 1,0 3.00,0a1.50,1.50 0 1,0 -3.00,0Z"/>
+        <path
+            android:fillColor="#ffe066"
+            android:pathData="M56.80,54.00a4.20,5.00 0 1,0 8.40,0a4.20,5.00 0 1,0 -8.40,0Z"/>
+        <path
+            android:fillColor="#ffffff"
+            android:pathData="M60.90,52.20a1.50,1.50 0 1,0 3.00,0a1.50,1.50 0 1,0 -3.00,0Z"/>
+        <path
+            android:fillColor="#ff7a93"
+            android:pathData="M31.40,61.00a3.60,2.20 0 1,0 7.20,0a3.60,2.20 0 1,0 -7.20,0Z"
+            android:fillAlpha="0.55"/>
+        <path
+            android:fillColor="#ff7a93"
+            android:pathData="M61.40,61.00a3.60,2.20 0 1,0 7.20,0a3.60,2.20 0 1,0 -7.20,0Z"
+            android:fillAlpha="0.55"/>
+        <path
+            android:pathData="M45.00,62.00Q47.50,65.50 50.00,62.00Q52.50,65.50 55.00,62.00"
+            android:strokeColor="#ffe066"
+            android:strokeWidth="2.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"/>
+        <path
+            android:fillColor="#ff9fb3"
+            android:pathData="M47.50,59.50L52.50,59.50L50.00,62.00Z"/>
+        <path
+            android:pathData="M36,58L20,53.4"
+            android:strokeColor="#ffffff"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeAlpha="0.8"/>
+        <path
+            android:pathData="M36,63L20,62.4"
+            android:strokeColor="#ffffff"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeAlpha="0.8"/>
+        <path
+            android:pathData="M64,58L80,53.4"
+            android:strokeColor="#ffffff"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeAlpha="0.8"/>
+        <path
+            android:pathData="M64,63L80,62.4"
+            android:strokeColor="#ffffff"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeAlpha="0.8"/>
+    </group>
+</vector>

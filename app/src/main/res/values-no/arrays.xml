@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="loading_server_phrases">
+        <item>Vekker %1$s …</item>
+        <item>Kobler til %1$s …</item>
+        <item>Fyrer opp %1$s …</item>
+        <item>Ringer %1$s …</item>
+        <item>Starter %1$s …</item>
+        <item>Aktiverer %1$s …</item>
+        <item>Gir %1$s en sjanse …</item>
+    </array>
+</resources>

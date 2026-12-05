@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tvSheetRoot"
+    android:background="#b3000000"
+    android:focusable="false"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <org.clipbox.player.tv.widget.TvPanel
+        android:layout_gravity="center"
+        android:layout_width="820dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/tv_sheet_margin"
+        android:layout_marginBottom="@dimen/tv_sheet_margin"
+        app:tvPanelCornerRadius="@dimen/tv_panel_radius"
+        app:tvPanelTint="@color/tv_panel_tint">
+        <LinearLayout
+            android:orientation="vertical"
+            android:paddingTop="26dp"
+            android:paddingBottom="22dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="30dp"
+            android:paddingEnd="30dp">
+            <TextView
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/tv_text_primary"
+                android:ellipsize="end"
+                android:id="@+id/tvSheetTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:maxLines="1"/>
+            <FrameLayout
+                android:id="@+id/tvSheetContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </org.clipbox.player.tv.widget.TvPanel>
+</FrameLayout>

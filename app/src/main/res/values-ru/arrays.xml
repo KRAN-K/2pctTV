@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25</item>
+        <item>0,5</item>
+        <item>0,75</item>
+        <item>Обычная</item>
+        <item>1,25</item>
+        <item>1,5</item>
+        <item>2</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Будим %1$s…</item>
+        <item>Подключаемся к %1$s…</item>
+        <item>Раскручиваем %1$s…</item>
+        <item>Соединяемся с %1$s…</item>
+        <item>Запускаем %1$s…</item>
+        <item>Расталкиваем %1$s…</item>
+        <item>Пробуем %1$s…</item>
+    </array>
+</resources>

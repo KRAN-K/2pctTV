@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="loading_server_phrases">
+        <item>%1$s କୁ ଜଗାଯାଉଛି…</item>
+        <item>%1$s ସହ ସଂଯୋଗ କରାଯାଉଛି…</item>
+        <item>%1$s ଚାଲୁ କରାଯାଉଛି…</item>
+        <item>%1$s କୁ ଡାଏଲ୍ କରାଯାଉଛି…</item>
+        <item>%1$s ବୁଟ୍ ହେଉଛି…</item>
+        <item>%1$s କୁ ଉଠାଯାଉଛି…</item>
+        <item>%1$s ଚେଷ୍ଟା କରାଯାଉଛି…</item>
+    </array>
+</resources>

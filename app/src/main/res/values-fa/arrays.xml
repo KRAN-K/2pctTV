@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>۰٫۲۵ برابر</item>
+        <item>۰٫۵ برابر</item>
+        <item>۰٫۷۵ برابر</item>
+        <item>عادی</item>
+        <item>۱٫۲۵ برابر</item>
+        <item>۱٫۵ برابر</item>
+        <item>۲ برابر</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>در حال بیدار کردن %1$s…</item>
+        <item>در حال اتصال به %1$s…</item>
+        <item>در حال آماده‌سازی %1$s…</item>
+        <item>در حال تماس با %1$s…</item>
+        <item>در حال راه‌اندازی %1$s…</item>
+        <item>در حال فراخواندن %1$s…</item>
+        <item>در حال امتحان %1$s…</item>
+    </array>
+</resources>

@@ -1,0 +1,104 @@
+package defpackage;
+
+import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import androidx.core.widget.NestedScrollView;
+import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
+import com.google.android.material.appbar.MaterialToolbar;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes2.dex */
+public final class v4 {
+    public final ImageView A;
+    public final ImageView B;
+    public final LinearLayout C;
+    public final TextView D;
+    public final ProgressBar E;
+    public final LinearLayout F;
+    public final SwipeRefreshLayout G;
+    public final MaterialToolbar H;
+    public final EditText I;
+    public final jl2 J;
+    public final TextView K;
+    public final LinearLayout L;
+    public final LinearLayout M;
+    public final ImageView N;
+    public final TextView O;
+    public final TextView P;
+    public final CoordinatorLayout a;
+    public final NestedScrollView b;
+    public final FrameLayout c;
+    public final ImageView d;
+    public final TextView e;
+    public final LinearLayout f;
+    public final LinearLayout g;
+    public final LinearLayout h;
+    public final LinearLayout i;
+    public final LinearLayout j;
+    public final TextView k;
+    public final ImageView l;
+    public final TextView m;
+    public final TextView n;
+    public final TextView o;
+    public final LinearLayout p;
+    public final TextView q;
+    public final LinearLayout r;
+    public final EditText s;
+    public final ImageView t;
+    public final TextView u;
+    public final TextView v;
+    public final LinearLayout w;
+    public final LinearLayout x;
+    public final ImageView y;
+    public final LinearLayout z;
+
+    public v4(CoordinatorLayout coordinatorLayout, NestedScrollView nestedScrollView, FrameLayout frameLayout, ImageView imageView, TextView textView, LinearLayout linearLayout, LinearLayout linearLayout2, LinearLayout linearLayout3, LinearLayout linearLayout4, LinearLayout linearLayout5, TextView textView2, ImageView imageView2, TextView textView3, TextView textView4, TextView textView5, LinearLayout linearLayout6, TextView textView6, LinearLayout linearLayout7, EditText editText, ImageView imageView3, TextView textView7, TextView textView8, LinearLayout linearLayout8, LinearLayout linearLayout9, ImageView imageView4, LinearLayout linearLayout10, ImageView imageView5, ImageView imageView6, LinearLayout linearLayout11, TextView textView9, ProgressBar progressBar, LinearLayout linearLayout12, SwipeRefreshLayout swipeRefreshLayout, MaterialToolbar materialToolbar, EditText editText2, jl2 jl2Var, TextView textView10, LinearLayout linearLayout13, LinearLayout linearLayout14, ImageView imageView7, TextView textView11, TextView textView12) {
+        this.a = coordinatorLayout;
+        this.b = nestedScrollView;
+        this.c = frameLayout;
+        this.d = imageView;
+        this.e = textView;
+        this.f = linearLayout;
+        this.g = linearLayout2;
+        this.h = linearLayout3;
+        this.i = linearLayout4;
+        this.j = linearLayout5;
+        this.k = textView2;
+        this.l = imageView2;
+        this.m = textView3;
+        this.n = textView4;
+        this.o = textView5;
+        this.p = linearLayout6;
+        this.q = textView6;
+        this.r = linearLayout7;
+        this.s = editText;
+        this.t = imageView3;
+        this.u = textView7;
+        this.v = textView8;
+        this.w = linearLayout8;
+        this.x = linearLayout9;
+        this.y = imageView4;
+        this.z = linearLayout10;
+        this.A = imageView5;
+        this.B = imageView6;
+        this.C = linearLayout11;
+        this.D = textView9;
+        this.E = progressBar;
+        this.F = linearLayout12;
+        this.G = swipeRefreshLayout;
+        this.H = materialToolbar;
+        this.I = editText2;
+        this.J = jl2Var;
+        this.K = textView10;
+        this.L = linearLayout13;
+        this.M = linearLayout14;
+        this.N = imageView7;
+        this.O = textView11;
+        this.P = textView12;
+    }
+}

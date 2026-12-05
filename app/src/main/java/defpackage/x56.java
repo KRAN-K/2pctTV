@@ -1,0 +1,37 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes.dex */
+public final class x56 extends xf6 {
+    private static final x56 zzb;
+    private int zzd;
+    private String zze = "";
+    private long zzf;
+
+    static {
+        x56 x56Var = new x56();
+        zzb = x56Var;
+        xf6.e(x56.class, x56Var);
+    }
+
+    @Override // defpackage.xf6
+    public final Object h(int i, xf6 xf6Var) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return new ai6(zzb, "\u0001\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001ဈ\u0000\u0002ဂ\u0001", new Object[]{"zzd", "zze", "zzf"});
+        }
+        if (i2 == 3) {
+            return new x56();
+        }
+        if (i2 == 4) {
+            return new ct5(zzb);
+        }
+        if (i2 != 5) {
+            return null;
+        }
+        return zzb;
+    }
+}

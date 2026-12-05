@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25-fach</item>
+        <item>0,5-fach</item>
+        <item>0,75-fach</item>
+        <item>Standard</item>
+        <item>1,25-fach</item>
+        <item>1,5-fach</item>
+        <item>2-fach</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>%1$s wird geweckt…</item>
+        <item>Verbindung zu %1$s wird hergestellt…</item>
+        <item>%1$s wird hochgefahren…</item>
+        <item>%1$s wird angewählt…</item>
+        <item>%1$s wird gestartet…</item>
+        <item>%1$s wird aufgeweckt…</item>
+        <item>Versuche es mit %1$s…</item>
+    </array>
+</resources>

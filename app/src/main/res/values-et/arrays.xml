@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25-kordne</item>
+        <item>0,5-kordne</item>
+        <item>0,75-kordne</item>
+        <item>Tavaline</item>
+        <item>1,25-kordne</item>
+        <item>1,5-kordne</item>
+        <item>2-kordne</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Äratan: %1$s…</item>
+        <item>Ühendan: %1$s…</item>
+        <item>Käivitan: %1$s…</item>
+        <item>Valin numbrit: %1$s…</item>
+        <item>Laadin: %1$s…</item>
+        <item>Ergutan: %1$s…</item>
+        <item>Proovin: %1$s…</item>
+    </array>
+</resources>

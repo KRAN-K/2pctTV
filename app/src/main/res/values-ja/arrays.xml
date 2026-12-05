@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>標準</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>%1$s を起こしています…</item>
+        <item>%1$s に接続中…</item>
+        <item>%1$s を準備中…</item>
+        <item>%1$s を呼び出し中…</item>
+        <item>%1$s を起動中…</item>
+        <item>%1$s を呼び覚ましています…</item>
+        <item>%1$s を試しています…</item>
+    </array>
+</resources>

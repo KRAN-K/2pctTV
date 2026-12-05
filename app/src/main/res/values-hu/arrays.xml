@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25×</item>
+        <item>0,5×</item>
+        <item>0,75×</item>
+        <item>Normál</item>
+        <item>1,25×</item>
+        <item>1,5×</item>
+        <item>2×</item>
+    </array>
+    <array name="loading_server_phrases">
+        <item>Ébresztjük: %1$s…</item>
+        <item>Csatlakozás: %1$s…</item>
+        <item>Felpörgetjük: %1$s…</item>
+        <item>Tárcsázzuk: %1$s…</item>
+        <item>Indítjuk: %1$s…</item>
+        <item>Felrázzuk: %1$s…</item>
+        <item>Kipróbáljuk: %1$s…</item>
+    </array>
+</resources>

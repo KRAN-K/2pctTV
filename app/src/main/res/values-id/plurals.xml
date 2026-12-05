@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="remove_items_fmt">
+        <item quantity="one">Anda yakin? (%1$d item)</item>
+        <item quantity="other">Anda yakin? (%1$d item)</item>
+    </plurals>
+</resources>

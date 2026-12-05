@@ -1,0 +1,12 @@
+package defpackage;
+
+import android.graphics.Insets;
+import android.graphics.drawable.Drawable;
+
+/* JADX INFO: compiled from: r8-map-id-cbc13846d94e4433693ed4f828293e6e92301225d1834891c3d8d2da7e4c322a */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class sx0 {
+    public static Insets a(Drawable drawable) {
+        return drawable.getOpticalInsets();
+    }
+}
